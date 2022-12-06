@@ -1,7 +1,6 @@
 Welcome to the Dragon-Ball-Y wiki!
 
-Controls: 
-
+Controls:  
 Move - WASD  
 Fly - R  
 Attack - SPACE, Left click
